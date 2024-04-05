@@ -36,6 +36,7 @@ ajaxComplete(function(){...})
 <script type="text/javascript">
 $(function(){
    $("#member").on("submit",function(){//"확인"버튼을 눌렀을 때...
+
       var d=$(this).serialize();//폼 요소에 전송할 데이터를 재가공합니다.
 
       $.ajax({
@@ -43,6 +44,7 @@ $(function(){
           type:"post",  //데이터 전송 방식
           data:d,   //전송할 데이터
           success:function(result){ //전송 및 요청이 정상적으로 되었을 때...
+
             $("#txt1").text(result);
           }
       });
