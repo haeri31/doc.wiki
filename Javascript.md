@@ -13,13 +13,13 @@ Ajax(Asynchronous JavaScript and XML)란 비동기 방식의 Javascript와 XML�
 
 load()
        : 외부 컨텐츠를 가져올 때 사용.
-$.ajax()
-       : 데이터를 서버에 HTTP POST, GET 방식으로 전송이 가능하며, (X)HTML, XML, JSON, 텍스트 유형에 데이터를 요청할 수 있는 통합적인 메소드.  $.post(), $.get(), $.getJSON() 메소드의 기능을 하나로 합쳐 놓은 것이라고 보면 됨.
-$.post()
-$.get()
-$.getJSON()
+`$.ajax()`
+       : 데이터를 서버에 HTTP POST, GET 방식으로 전송이 가능하며, (X)HTML, XML, JSON, 텍스트 유형에 데이터를 요청할 수 있는 통합적인 메소드.  `$.post()`, `$.get()`, `$.getJSON()` 메소드의 기능을 하나로 합쳐 놓은 것이라고 보면 됨.
+`$.post()`
+`$.get()`
+`$.getJSON()`
      : 데이터를 서버에 HTTP GET 방식으로 전송한 후 서버 측 응답을 JSON 형식으로 받을 때 사용.
-$.getScript()
+`$.getScript()`
 .ajaxStop(function(){...})
 .ajaxSuccess(function(){...})
      : ajax 요청이 성공적으로 완료되면 함수의 실행문을 수행.
