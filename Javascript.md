@@ -5,7 +5,7 @@ javascript 의 ajax관련 내용이 가끔 잘 기억이 안나서 여기에 기
 
 Ajax 부분 정리.
 
-Ajax(Asynchronous JavaScript and XML)란 비동기 방식의 Javascript와 XML을 가리킨다.
+- Ajax(Asynchronous JavaScript and XML)란 비동기 방식의 Javascript와 XML을 가리킨다.
 
 - 동기 방식과 비동기 방식의 차이점은, 동기 방식의 경우는 서버에 신호를 보냈을 때 응답이 돌아와야 다음 동작을 수행할 수 있지만, 비동기 방식은 그와 반대로 신호를 보냈을 때 응답 상태와 상관없이 다음 동작을 수행할 수 있다는 것.
 
@@ -31,19 +31,19 @@ ajaxComplete(function(){...})
      : Ajax 통신이 완료되면 함수의 실행문을 실행.
 
 
-[ 도서 예제 1. ]
-`
+## [ 도서 예제 1. ]
+
 <script type="text/javascript">
 $(function(){
-   $("#member").on("submit",function(){//"확인"버튼을 눌렀을 때...
+   $("#member").on("submit",function(){//"확인"버튼을 눌렀을 때.
 
-      var d=$(this).serialize();//폼 요소에 전송할 데이터를 재가공합니다.
+      var d=$(this).serialize(); //폼 요소에 전송할 데이터를 재가공합니다
 
       $.ajax({
           url:"member.php", //데이터 전송 및 요청할 URL 주소
           type:"post",  //데이터 전송 방식
           data:d,   //전송할 데이터
-          success:function(result){ //전송 및 요청이 정상적으로 되었을 때...
+          success:function(result){ //전송 및 요청이 정상적으로 되었을 때
 
             $("#txt1").text(result);
           }
@@ -67,7 +67,7 @@ $(function(){
 </form>
 <h1 id="txt1"></h1>
 </body>
-`
+...
 
 
 $.ajax() 메소드 옵션 종류.
