@@ -2,13 +2,15 @@
 javascript 의 ajax관련 내용이 가끔 잘 기억이 안나서 여기에 기록.
 
 [도서] Do it! 자바스크립트 + 제이쿼리 입문, 정인용 저, 이지스퍼블리싱.
+
 Ajax 부분 정리.
 
--. Ajax(Asynchronous JavaScript and XML)란 비동기 방식의 Javascript와 XML을 가리킨다.
+Ajax(Asynchronous JavaScript and XML)란 비동기 방식의 Javascript와 XML을 가리킨다.
 
--. 동기 방식과 비동기 방식의 차이점은, 동기 방식의 경우는 서버에 신호를 보냈을 때 응답이 돌아와야 다음 동작을 수행할 수 있지만, 비동기 방식은 그와 반대로 신호를 보냈을 때 응답 상태와 상관없이 다음 동작을 수행할 수 있다는 것.
+- 동기 방식과 비동기 방식의 차이점은, 동기 방식의 경우는 서버에 신호를 보냈을 때 응답이 돌아와야 다음 동작을 수행할 수 있지만, 비동기 방식은 그와 반대로 신호를 보냈을 때 응답 상태와 상관없이 다음 동작을 수행할 수 있다는 것.
 
--. Ajax 관련 메소드의 종류.(필요 중요도 높은 것만 설명 적음. 없거나 더 궁금하면 검색.)
+- Ajax 관련 메소드의 종류.(필요 중요도 높은 것만 설명 적음. 없거나 더 궁금하면 검색.)
+
 load()
        : 외부 컨텐츠를 가져올 때 사용.
 $.ajax()
@@ -30,7 +32,7 @@ ajaxComplete(function(){...})
 
 
 [ 도서 예제 1. ]
-
+`
 <script type="text/javascript">
 $(function(){
    $("#member").on("submit",function(){//"확인"버튼을 눌렀을 때...
@@ -63,6 +65,7 @@ $(function(){
 </form>
 <h1 id="txt1"></h1>
 </body>
+`
 
 
 $.ajax() 메소드 옵션 종류.
